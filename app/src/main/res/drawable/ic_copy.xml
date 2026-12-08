@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dos carpetas iguales superpuestas: copiar -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M8,14 H2 V3 H6 L7.6,5 H15 V11.5"
+        android:strokeColor="@color/z_green"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M8,9.5 H12 L13.6,11.5 H22 V21 H8 Z"
+        android:strokeColor="@color/z_green"
+        android:strokeWidth="1.7"
+        android:strokeLineJoin="round" />
+</vector>

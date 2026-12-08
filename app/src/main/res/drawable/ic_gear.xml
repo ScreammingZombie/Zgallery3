@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Engranaje (opciones). Generado con tools/make_gear.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/z_green"
+        android:fillType="evenOdd"
+        android:pathData="M19.25,10.52 L22.12,10.76 L22.12,13.24 L19.25,13.48 L18.17,16.08 L20.04,18.28 L18.28,20.04 L16.08,18.17 L13.48,19.25 L13.24,22.12 L10.76,22.12 L10.52,19.25 L7.92,18.17 L5.72,20.04 L3.96,18.28 L5.83,16.08 L4.75,13.48 L1.88,13.24 L1.88,10.76 L4.75,10.52 L5.83,7.92 L3.96,5.72 L5.72,3.96 L7.92,5.83 L10.52,4.75 L10.76,1.88 L13.24,1.88 L13.48,4.75 L16.08,5.83 L18.28,3.96 L20.04,5.72 L18.17,7.92 Z M8.50,12.00 a3.50,3.50 0 1,0 7.00,0 a3.50,3.50 0 1,0 -7.00,0 Z" />
+</vector>

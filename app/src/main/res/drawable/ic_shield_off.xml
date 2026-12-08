@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Escudo tachado: desproteger -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#337ED321"
+        android:pathData="M12,2.5 L20.5,5.8 V11.5 C20.5,16.4 17,20.2 12,21.5 C7,20.2 3.5,16.4 3.5,11.5 V5.8 Z"
+        android:strokeColor="@color/z_green"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M4.5,4.5 L19.5,19.5"
+        android:strokeColor="@color/z_red_light"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round" />
+</vector>

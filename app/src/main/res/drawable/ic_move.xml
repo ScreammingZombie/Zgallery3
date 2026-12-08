@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Una carpeta con una flecha hacia otra: mover -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="24dp"
+    android:viewportWidth="32"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M1,5 H5 L6.6,7 H11 V19 H1 Z M21,5 H25 L26.6,7 H31 V19 H21 Z M12.5,12 H19.5 M16.8,9 L19.8,12 L16.8,15"
+        android:strokeColor="@color/z_green"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
